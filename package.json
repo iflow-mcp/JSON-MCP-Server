@@ -1,24 +1,33 @@
 {
-  "name": "@gongrzhe/server-json-mcp",
-  "version": "1.0.3",
-  "type": "module",
+  "name": "@iflow-mcp/JSON-MCP-Server",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server for querying and filtering JSON data from URLs using JSONPath syntax",
   "main": "build/index.js",
   "bin": {
     "server-json-mcp": "./build/index.js"
   },
   "scripts": {
-    "build": "tsc",
-    "watch": "tsc -w"
+    "build": "npx tsc",
+    "start": "node build/index.js",
+    "dev": "npx tsc --watch"
   },
+  "keywords": [
+    "mcp",
+    "json",
+    "jsonpath",
+    "query",
+    "filter",
+    "api"
+  ],
+  "author": "gongrzhe",
+  "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
     "jsonpath": "^1.1.1",
-    "node-fetch": "^3.3.0",
-    "zod": "^3.21.4"
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
-    "@types/jsonpath": "^0.2.0",
-    "@types/node": "^18.0.0",
-    "typescript": "^5.0.0"
+    "@types/node": "^22.8.6",
+    "typescript": "^5.6.3"
   }
-} 
+}

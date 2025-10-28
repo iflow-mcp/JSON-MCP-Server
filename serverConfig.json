@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"JSON-MCP-Server\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/JSON-MCP-Server\"],\"values\":{}}}}"
+}
